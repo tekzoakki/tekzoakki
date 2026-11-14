@@ -9,6 +9,7 @@
 <p>
 <a href="https://github.com/coder-with-bca"><img src="https://img.shields.io/badge/GitHub-coder--with--bca-161B22?style=for-the-badge&logo=github" alt="GitHub"/></a>
 <a href="https://www.instagram.com/coder_with_bca"><img src="https://img.shields.io/badge/Instagram-coder__with__bca-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://coder-with-bca.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-5cd6f5?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/></a>
 <a href="https://youtube.com/@coder_with_bca"><img src="https://img.shields.io/badge/YouTube-Coder_With_BCA-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 </p>
 
@@ -97,7 +98,7 @@ A digital ebook storefront project by Akki & Aadi.
 
 **Technologies:** HTML, CSS, JavaScript
 
-<a href="https://github.com/coder-with-bca/crazy-ebook">Explore Project →</a>
+<a href="https://crazyebooksofficial.github.io/crazy-ebooks/">Visit the Store →</a>
 
 </td>
 </tr>
@@ -114,7 +115,7 @@ A browser-based chat starter project exploring modern web technologies.
 
 **Technologies:** JavaScript, Supabase
 
-<a href="https://github.com/coder-with-bca/Secret-Chat">Explore Project →</a>
+<a href="https://github.com/coder-with-bca?tab=repositories">More on GitHub →</a>
 
 </td>
 <td width="50%" valign="top">
