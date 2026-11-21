@@ -98,7 +98,7 @@ A digital ebook storefront project by Akki & Aadi.
 
 **Technologies:** HTML, CSS, JavaScript
 
-<a href="https://crazyebooksofficial.github.io/crazy-ebooks/">Visit the Store →</a>
+<a href="https://crazyebooksofficial.github.io/cb/">Visit the Store →</a>
 
 </td>
 </tr>
