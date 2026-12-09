@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 216" width="960" height="216" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Akash Maurya (Akki) — Coder With BCA</title>
+  <desc id="banner-desc">Student developer and tech creator. Learning in public, building useful web tools, and making coding easier for beginners.</desc>
+
+  <defs>
+    <linearGradient id="navy-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061022" />
+      <stop offset="55%" stop-color="#0b1b36" />
+      <stop offset="100%" stop-color="#0e2547" />
+    </linearGradient>
+
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+
+    <radialGradient id="cyan-glow" cx="78%" cy="32%" r="42%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="mint-glow" cx="88%" cy="76%" r="36%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.13" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#38bdf8" fill-opacity="0.12" />
+    </pattern>
+
+    <style>
+      .pulse-dot {
+        animation: statusPulse 3s ease-in-out infinite;
+      }
+      @keyframes statusPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-dot {
+          animation: none;
+          opacity: 1;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Deep navy container with theme-safe border -->
+  <rect x="1" y="1" width="958" height="214" rx="16" fill="url(#navy-bg)" stroke="#1e3a5f" stroke-width="1.5" />
+
+  <!-- Subtle background grid and ambient glows -->
+  <rect x="520" y="16" width="420" height="184" rx="12" fill="url(#dot-grid)" opacity="0.85" />
+  <rect x="1" y="1" width="958" height="214" rx="16" fill="url(#cyan-glow)" />
+  <rect x="1" y="1" width="958" height="214" rx="16" fill="url(#mint-glow)" />
+
+  <!-- Top-left accent stripe -->
+  <rect x="44" y="34" width="48" height="3" rx="1.5" fill="url(#accent-line)" />
+
+  <!-- Brand eyebrow pill with single subtle animated detail -->
+  <rect x="44" y="48" width="186" height="28" rx="14" fill="#0d2240" stroke="#22d3ee" stroke-opacity="0.38" stroke-width="1" />
+  <circle class="pulse-dot" cx="62" cy="62" r="4.5" fill="#34d399" />
+  <text x="76" y="67" fill="#a5f3fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.4">CODER WITH BCA</text>
+
+  <!-- Primary title -->
+  <text x="44" y="128" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.8">
+    Akash Maurya <tspan fill="#67e8f9" font-size="30" font-weight="500">(Akki)</tspan>
+  </text>
+
+  <!-- Role & focus subtitle -->
+  <text x="44" y="166" fill="#e2e8f0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="400">
+    Student developer &amp; tech creator <tspan fill="#34d399">·</tspan> <tspan fill="#bae6fd">Learn · Build · Share</tspan>
+  </text>
+
+  <!-- Right-side minimalist code motif -->
+  <g transform="translate(690, 44)">
+    <rect x="0" y="0" width="226" height="128" rx="12" fill="#08152b" fill-opacity="0.9" stroke="#1e3a5f" stroke-width="1.2" />
+    <!-- Window dots -->
+    <circle cx="20" cy="18" r="3.5" fill="#38bdf8" fill-opacity="0.7" />
+    <circle cx="33" cy="18" r="3.5" fill="#34d399" fill-opacity="0.7" />
+    <circle cx="46" cy="18" r="3.5" fill="#64748b" fill-opacity="0.55" />
+    <line x1="1" y1="32" x2="225" y2="32" stroke="#1e3a5f" stroke-width="1" />
+
+    <!-- Minimal geometric prompt lines (abstracted, high-contrast) -->
+    <text x="18" y="60" fill="#22d3ee" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600">&gt;_</text>
+    <rect x="48" y="50" width="112" height="9" rx="4.5" fill="#38bdf8" fill-opacity="0.45" />
+
+    <rect x="18" y="76" width="84" height="8" rx="4" fill="#34d399" fill-opacity="0.55" />
+    <rect x="110" y="76" width="64" height="8" rx="4" fill="#94a3b8" fill-opacity="0.28" />
+
+    <rect x="18" y="98" width="136" height="8" rx="4" fill="#22d3ee" fill-opacity="0.28" />
+    <rect x="162" y="98" width="38" height="8" rx="4" fill="#34d399" fill-opacity="0.45" />
+  </g>
+</svg>
