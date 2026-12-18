@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 216" width="960" height="216" role="img" aria-labelledby="banner-title banner-desc">
-  <title id="banner-title">Akash Maurya (Akki) — Coder With BCA</title>
+  <title id="banner-title">Akash Maurya (Akki) — tekzo_akki</title>
   <desc id="banner-desc">Student developer and tech creator. Learning in public, building useful web tools, and making coding easier for beginners.</desc>
 
   <defs>
@@ -59,7 +59,7 @@
   <!-- Brand eyebrow pill with single subtle animated detail -->
   <rect x="44" y="48" width="186" height="28" rx="14" fill="#0d2240" stroke="#22d3ee" stroke-opacity="0.38" stroke-width="1" />
   <circle class="pulse-dot" cx="62" cy="62" r="4.5" fill="#34d399" />
-  <text x="76" y="67" fill="#a5f3fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.4">CODER WITH BCA</text>
+  <text x="76" y="67" fill="#a5f3fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.4">TEKZO_AKKI</text>
 
   <!-- Primary title -->
   <text x="44" y="128" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.8">
